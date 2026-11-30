@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore uma maquete arquitetônica fictícia.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Metamorfo 3D · Demonstração</title>
+  <link rel="icon" type="image/png" href="./assets/logotipo.png">
+  <link rel="stylesheet" href="./assets/site.css">
+  <script type="module" src="./assets/main.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <img src="./assets/logotipo.png" alt="Logotipo" width="68" height="68">
+    <div>
+      <h1>Maquete arquitetônica</h1>
+      <p>Demonstração interativa com um edifício fictício</p>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="sidebar">
+      <details open>
+        <summary>Escolher vista</summary>
+        <nav aria-label="Vistas da maquete">
+          <div class="group">
+            <h2>Edifício</h2>
+            <button data-view="all" aria-pressed="true">Maquete completa</button>
+            <button data-view="basement" aria-pressed="false">Subsolo</button>
+            <button data-view="ground" aria-pressed="false">Térreo</button>
+            <button data-view="first" aria-pressed="false">Primeiro pavimento</button>
+            <button data-view="second" aria-pressed="false">Segundo pavimento</button>
+            <button data-view="roof" aria-pressed="false">Cobertura</button>
+          </div>
+          <div class="group">
+            <h2>Tipologias ilustrativas</h2>
+            <button data-view="hmp" aria-pressed="false">Apartamento HMP</button>
+            <button data-view="his" aria-pressed="false">Apartamento HIS</button>
+          </div>
+        </nav>
+      </details>
+    </aside>
+
+    <section id="viewer" class="viewer" aria-labelledby="view-title">
+      <header class="view-header">
+        <div>
+          <h2 id="view-title">Maquete completa</h2>
+          <p id="view-description">Explore o edifício e sua implantação.</p>
+        </div>
+        <span class="badge">Prévia experimental</span>
+      </header>
+      <div id="stage" class="stage" tabindex="0" role="region" aria-label="Maquete interativa" aria-describedby="instructions">
+        <p id="status" class="status" role="status">Preparando a maquete…</p>
+      </div>
+      <div class="toolbar" role="group" aria-label="Controles da câmera">
+        <div class="camera-actions">
+          <button data-action="zoom-in" aria-label="Aproximar" title="Aproximar" disabled>+</button>
+          <button data-action="zoom-out" aria-label="Afastar" title="Afastar" disabled>−</button>
+          <button data-action="fit" disabled>Enquadrar</button>
+          <button data-action="fullscreen" disabled>Tela cheia</button>
+        </div>
+        <button id="mirror" aria-pressed="false" hidden>Espelhar</button>
+      </div>
+      <p id="instructions" class="instructions">Arraste para girar. Use a roda ou a pinça para ampliar. Pelo teclado, use as setas e +/−.</p>
+      <noscript><p class="instructions">Ative o JavaScript para girar e ampliar a maquete.</p></noscript>
+    </section>
+  </main>
+  <footer>A geometria exibida é fictícia. Mesmo sem botão de download, os dados enviados ao navegador podem ser extraídos.</footer>
+</body>
+</html>
