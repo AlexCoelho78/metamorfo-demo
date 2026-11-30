@@ -72,3 +72,5 @@ footer { padding: 16px 2px 23px; }
 
 body.viewer-expanded { overflow: hidden; }
 .viewer.expanded { position: fixed; inset: 0; z-index: 5; }
+
+.status:not([hidden]) { background: #d8ded6de; }
